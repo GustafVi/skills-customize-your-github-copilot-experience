@@ -72,6 +72,20 @@
           "type": "python"
         }
       ]
+    },
+    {
+      "id": "pytest-unit-testing",
+      "title": "Testing Python Functions with pytest",
+      "description": "Write unit tests with assertions, parametrization, and expected errors",
+      "path": "assignments/pytest-unit-testing",
+      "dueDate": "2026-12-20",
+      "attachments": [
+        {
+          "name": "Starter Code",
+          "file": "starter-code.py",
+          "type": "python"
+        }
+      ]
     }
   ]
 }
